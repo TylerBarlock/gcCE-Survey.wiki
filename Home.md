@@ -1,5 +1,7 @@
 Welcome to the gcCE-Survey wiki!
 
+Use "npm start" to launch project
+
 CMDS  - 
 * git checkout : switches to a branch
 * git checkout -b : makes a branch 
