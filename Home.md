@@ -1,8 +1,8 @@
 Welcome to the gcCE-Survey wiki!
 
 CMDS  - 
-git checkout : switches to a branch
-git checkout -b : makes a branch
+git checkout : switches to a branch /n
+git checkout -b : makes a branch /n
 git status : shows changes in a file
 git add -u : adds all changed files
 git reset lib/main.dart : removes the file incase you didnt want to add
